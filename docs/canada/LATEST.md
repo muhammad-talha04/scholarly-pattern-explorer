@@ -1,7 +1,7 @@
 # Weekly snapshot
 
-_Generated 2026-11-01 11:07. Corpus: 3,822 papers, 18,831 authors,
-1,112 topics, publication years 2023-2026._
+_Generated 2026-12-01 22:22. Corpus: 5,622 papers, 25,779 authors,
+1,293 topics, publication years 2023-2026._
 
 ![papers per year](charts/papers_per_year.png)
 
@@ -13,27 +13,26 @@ _no rows_
 ## Declining topic pairs
 | itemset | first_window | first_support | last_window | last_support | change |
 |---|---|---|---|---|---|
-| Quantum Computing Algorithms and Architecture \| Quantum Information and Cryptography | 2023 | 0.0388 | 2024 | 0.0355 | -0.0033 |
+| Quantum Computing Algorithms and Architecture \| Quantum Information and Cryptography | 2023 | 0.0275 | 2024 | 0.023 | -0.0045 |
 
 ## Strongest patterns in 2024-2026
 | itemset | k | support_count | n_tx | support |
 |---|---|---|---|---|
-| Quantum Computing Algorithms and Architecture \| Quantum Information and Cryptography | 2 | 108 | 3042 | 0.03550295857988166 |
-| Anomaly Detection Techniques and Applications \| Network Security and Intrusion Detection | 2 | 66 | 3042 | 0.021696252465483234 |
+| Quantum Computing Algorithms and Architecture \| Quantum Information and Cryptography | 2 | 110 | 4780 | 0.02301255230125523 |
 
 ## Collaboration network, 2024-2026
 | author | collaborators | joint_papers |
 |---|---|---|
-| Xuemin Shen | 31 | 199 |
-| Dusit Tao Niyato | 19 | 151 |
-| Habib Hamam | 18 | 123 |
-| Jiawen Kang | 16 | 111 |
-| Witold Pedrycz | 14 | 55 |
-| Hongyang Du | 11 | 93 |
-| Fei Richard Yu | 11 | 45 |
-| Tehseen Mazhar | 10 | 84 |
-| Zehui Xiong | 9 | 78 |
-| Trung Q. Duong | 9 | 45 |
+| Xuemin Shen | 22 | 190 |
+| Florian Kofler | 18 | 70 |
+| Ujjwal Baid | 17 | 71 |
+| Bjoern H. Menze | 16 | 72 |
+| Dusit Tao Niyato | 15 | 147 |
+| Maruf Adewole | 15 | 60 |
+| Verena Chung | 15 | 60 |
+| Dominic LaBella | 15 | 56 |
+| Habib Hamam | 14 | 122 |
+| Udunna Anazodo | 14 | 58 |
 
 ![network](charts/coauthor_network.png)
 
