@@ -1,0 +1,582 @@
+{
+ "date": "2026-12-01",
+ "total_papers": 110560,
+ "n_windows": 10,
+ "n_patterns": 1447,
+ "top_pairs_by_window": {
+  "2015": [
+   {
+    "itemset": "Quantum Computing Algorithms and Architecture | Quantum Information and Cryptography",
+    "support": 0.05834
+   },
+   {
+    "itemset": "Natural Language Processing Techniques | Topic Modeling",
+    "support": 0.03792
+   },
+   {
+    "itemset": "Cloud Data Security Solutions | Cryptography and Data Security",
+    "support": 0.02896
+   },
+   {
+    "itemset": "Speech Recognition and Synthesis | Speech and Audio Processing",
+    "support": 0.02651
+   },
+   {
+    "itemset": "Advanced Clustering Algorithms Research | Data Mining and Machine Learning Applications",
+    "support": 0.023
+   },
+   {
+    "itemset": "Coding theory and cryptography | Cryptography and Residue Arithmetic",
+    "support": 0.02066
+   },
+   {
+    "itemset": "Coding theory and cryptography | Cryptographic Implementations and Security",
+    "support": 0.02054
+   },
+   {
+    "itemset": "Advanced Authentication Protocols Security | Cryptography and Data Security",
+    "support": 0.01902
+   },
+   {
+    "itemset": "Advanced Text Analysis Techniques | Topic Modeling",
+    "support": 0.01685
+   },
+   {
+    "itemset": "Cryptographic Implementations and Security | Cryptography and Residue Arithmetic",
+    "support": 0.01609
+   },
+   {
+    "itemset": "Formal Methods in Verification | Logic, programming, and type systems",
+    "support": 0.01568
+   },
+   {
+    "itemset": "Sentiment Analysis and Opinion Mining | Topic Modeling",
+    "support": 0.01545
+   },
+   {
+    "itemset": "Evolutionary Algorithms and Applications | Metaheuristic Optimization Algorithms Research",
+    "support": 0.01434
+   },
+   {
+    "itemset": "Coding theory and cryptography | Cryptography and Data Security",
+    "support": 0.01381
+   },
+   {
+    "itemset": "Cryptographic Implementations and Security | Cryptography and Data Security",
+    "support": 0.01276
+   },
+   {
+    "itemset": "Natural Language Processing Techniques | Speech and dialogue systems",
+    "support": 0.01276
+   },
+   {
+    "itemset": "Advanced Clustering Algorithms Research | Bayesian Methods and Mixture Models",
+    "support": 0.01235
+   },
+   {
+    "itemset": "Advanced Software Engineering Methodologies | Software Engineering Techniques and Practices",
+    "support": 0.012
+   },
+   {
+    "itemset": "Text and Document Classification Technologies | Topic Modeling",
+    "support": 0.01188
+   },
+   {
+    "itemset": "Library Science and Information Systems | Semantic Web and Ontologies",
+    "support": 0.01182
+   }
+  ],
+  "2016": [
+   {
+    "itemset": "Quantum Computing Algorithms and Architecture | Quantum Information and Cryptography",
+    "support": 0.05814
+   },
+   {
+    "itemset": "Natural Language Processing Techniques | Topic Modeling",
+    "support": 0.03929
+   },
+   {
+    "itemset": "Cloud Data Security Solutions | Cryptography and Data Security",
+    "support": 0.03054
+   },
+   {
+    "itemset": "Speech Recognition and Synthesis | Speech and Audio Processing",
+    "support": 0.0249
+   },
+   {
+    "itemset": "Advanced Clustering Algorithms Research | Data Mining and Machine Learning Applications",
+    "support": 0.02173
+   },
+   {
+    "itemset": "Coding theory and cryptography | Cryptography and Residue Arithmetic",
+    "support": 0.02032
+   },
+   {
+    "itemset": "Coding theory and cryptography | Cryptographic Implementations and Security",
+    "support": 0.02014
+   },
+   {
+    "itemset": "Advanced Text Analysis Techniques | Topic Modeling",
+    "support": 0.01815
+   },
+   {
+    "itemset": "Advanced Authentication Protocols Security | Cryptography and Data Security",
+    "support": 0.01785
+   },
+   {
+    "itemset": "Sentiment Analysis and Opinion Mining | Topic Modeling",
+    "support": 0.01785
+   },
+   {
+    "itemset": "Cryptographic Implementations and Security | Cryptography and Residue Arithmetic",
+    "support": 0.01615
+   },
+   {
+    "itemset": "Evolutionary Algorithms and Applications | Metaheuristic Optimization Algorithms Research",
+    "support": 0.01468
+   },
+   {
+    "itemset": "Formal Methods in Verification | Logic, programming, and type systems",
+    "support": 0.01386
+   },
+   {
+    "itemset": "Coding theory and cryptography | Cryptography and Data Security",
+    "support": 0.01374
+   },
+   {
+    "itemset": "Computer Science and Engineering | Cryptographic Implementations and Security",
+    "support": 0.01374
+   },
+   {
+    "itemset": "Cryptographic Implementations and Security | Cryptography and Data Security",
+    "support": 0.01345
+   },
+   {
+    "itemset": "Text and Document Classification Technologies | Topic Modeling",
+    "support": 0.0128
+   },
+   {
+    "itemset": "Advanced Clustering Algorithms Research | Bayesian Methods and Mixture Models",
+    "support": 0.01269
+   },
+   {
+    "itemset": "Advanced Text Analysis Techniques | Natural Language Processing Techniques",
+    "support": 0.0118
+   },
+   {
+    "itemset": "Coding theory and cryptography | Error Correcting Code Techniques",
+    "support": 0.01145
+   }
+  ],
+  "2017": [
+   {
+    "itemset": "Quantum Computing Algorithms and Architecture | Quantum Information and Cryptography",
+    "support": 0.05537
+   },
+   {
+    "itemset": "Natural Language Processing Techniques | Topic Modeling",
+    "support": 0.04097
+   },
+   {
+    "itemset": "Cloud Data Security Solutions | Cryptography and Data Security",
+    "support": 0.02968
+   },
+   {
+    "itemset": "Speech Recognition and Synthesis | Speech and Audio Processing",
+    "support": 0.0231
+   },
+   {
+    "itemset": "Sentiment Analysis and Opinion Mining | Topic Modeling",
+    "support": 0.02151
+   },
+   {
+    "itemset": "Coding theory and cryptography | Cryptography and Residue Arithmetic",
+    "support": 0.02028
+   },
+   {
+    "itemset": "Advanced Clustering Algorithms Research | Data Mining and Machine Learning Applications",
+    "support": 0.01998
+   },
+   {
+    "itemset": "Coding theory and cryptography | Cryptographic Implementations and Security",
+    "support": 0.01922
+   },
+   {
+    "itemset": "Advanced Text Analysis Techniques | Topic Modeling",
+    "support": 0.01769
+   },
+   {
+    "itemset": "Cryptographic Implementations and Security | Cryptography and Residue Arithmetic",
+    "support": 0.01646
+   },
+   {
+    "itemset": "Advanced Authentication Protocols Security | Cryptography and Data Security",
+    "support": 0.01546
+   },
+   {
+    "itemset": "Evolutionary Algorithms and Applications | Metaheuristic Optimization Algorithms Research",
+    "support": 0.01446
+   },
+   {
+    "itemset": "Text and Document Classification Technologies | Topic Modeling",
+    "support": 0.01417
+   },
+   {
+    "itemset": "Computer Science and Engineering | Cryptographic Implementations and Security",
+    "support": 0.01334
+   },
+   {
+    "itemset": "Cryptographic Implementations and Security | Cryptography and Data Security",
+    "support": 0.01299
+   },
+   {
+    "itemset": "Sentiment Analysis and Opinion Mining | Text and Document Classification Technologies",
+    "support": 0.01293
+   },
+   {
+    "itemset": "Coding theory and cryptography | Cryptography and Data Security",
+    "support": 0.0127
+   },
+   {
+    "itemset": "Formal Methods in Verification | Logic, programming, and type systems",
+    "support": 0.01234
+   },
+   {
+    "itemset": "Hate Speech and Cyberbullying Detection | Sentiment Analysis and Opinion Mining",
+    "support": 0.01211
+   },
+   {
+    "itemset": "Advanced Clustering Algorithms Research | Bayesian Methods and Mixture Models",
+    "support": 0.01205
+   }
+  ],
+  "2018": [
+   {
+    "itemset": "Quantum Computing Algorithms and Architecture | Quantum Information and Cryptography",
+    "support": 0.05679
+   },
+   {
+    "itemset": "Natural Language Processing Techniques | Topic Modeling",
+    "support": 0.04158
+   },
+   {
+    "itemset": "Cloud Data Security Solutions | Cryptography and Data Security",
+    "support": 0.02689
+   },
+   {
+    "itemset": "Sentiment Analysis and Opinion Mining | Topic Modeling",
+    "support": 0.02453
+   },
+   {
+    "itemset": "Speech Recognition and Synthesis | Speech and Audio Processing",
+    "support": 0.02123
+   },
+   {
+    "itemset": "Coding theory and cryptography | Cryptography and Residue Arithmetic",
+    "support": 0.02099
+   },
+   {
+    "itemset": "Advanced Clustering Algorithms Research | Data Mining and Machine Learning Applications",
+    "support": 0.01887
+   },
+   {
+    "itemset": "Coding theory and cryptography | Cryptographic Implementations and Security",
+    "support": 0.01852
+   },
+   {
+    "itemset": "Cryptographic Implementations and Security | Cryptography and Residue Arithmetic",
+    "support": 0.01698
+   },
+   {
+    "itemset": "Hate Speech and Cyberbullying Detection | Sentiment Analysis and Opinion Mining",
+    "support": 0.01634
+   },
+   {
+    "itemset": "Sentiment Analysis and Opinion Mining | Text and Document Classification Technologies",
+    "support": 0.01634
+   },
+   {
+    "itemset": "Advanced Text Analysis Techniques | Topic Modeling",
+    "support": 0.0158
+   },
+   {
+    "itemset": "Text and Document Classification Technologies | Topic Modeling",
+    "support": 0.01545
+   },
+   {
+    "itemset": "Evolutionary Algorithms and Applications | Metaheuristic Optimization Algorithms Research",
+    "support": 0.01392
+   },
+   {
+    "itemset": "Advanced Authentication Protocols Security | Cryptography and Data Security",
+    "support": 0.01368
+   },
+   {
+    "itemset": "Computer Science and Engineering | Cryptographic Implementations and Security",
+    "support": 0.01256
+   },
+   {
+    "itemset": "Cryptographic Implementations and Security | Cryptography and Data Security",
+    "support": 0.01221
+   },
+   {
+    "itemset": "Coding theory and cryptography | Cryptography and Data Security",
+    "support": 0.01179
+   },
+   {
+    "itemset": "Advanced Clustering Algorithms Research | Bayesian Methods and Mixture Models",
+    "support": 0.01162
+   },
+   {
+    "itemset": "Data Mining and Machine Learning Applications | Text and Document Classification Technologies",
+    "support": 0.01132
+   }
+  ],
+  "2019": [
+   {
+    "itemset": "Quantum Computing Algorithms and Architecture | Quantum Information and Cryptography",
+    "support": 0.0514
+   },
+   {
+    "itemset": "Natural Language Processing Techniques | Topic Modeling",
+    "support": 0.0377
+   },
+   {
+    "itemset": "Sentiment Analysis and Opinion Mining | Topic Modeling",
+    "support": 0.0231
+   },
+   {
+    "itemset": "Cloud Data Security Solutions | Cryptography and Data Security",
+    "support": 0.02274
+   },
+   {
+    "itemset": "Coding theory and cryptography | Cryptography and Residue Arithmetic",
+    "support": 0.01789
+   },
+   {
+    "itemset": "Hate Speech and Cyberbullying Detection | Sentiment Analysis and Opinion Mining",
+    "support": 0.01759
+   },
+   {
+    "itemset": "Sentiment Analysis and Opinion Mining | Text and Document Classification Technologies",
+    "support": 0.01658
+   },
+   {
+    "itemset": "Speech Recognition and Synthesis | Speech and Audio Processing",
+    "support": 0.01646
+   },
+   {
+    "itemset": "Advanced Clustering Algorithms Research | Data Mining and Machine Learning Applications",
+    "support": 0.01634
+   },
+   {
+    "itemset": "Coding theory and cryptography | Cryptographic Implementations and Security",
+    "support": 0.01532
+   },
+   {
+    "itemset": "Cryptographic Implementations and Security | Cryptography and Residue Arithmetic",
+    "support": 0.01442
+   },
+   {
+    "itemset": "Text and Document Classification Technologies | Topic Modeling",
+    "support": 0.01358
+   },
+   {
+    "itemset": "Advanced Text Analysis Techniques | Topic Modeling",
+    "support": 0.01203
+   },
+   {
+    "itemset": "Advanced Authentication Protocols Security | Cryptography and Data Security",
+    "support": 0.01185
+   },
+   {
+    "itemset": "Evolutionary Algorithms and Applications | Metaheuristic Optimization Algorithms Research",
+    "support": 0.01167
+   },
+   {
+    "itemset": "Cryptographic Implementations and Security | Cryptography and Data Security",
+    "support": 0.01077
+   },
+   {
+    "itemset": "Data Mining and Machine Learning Applications | Text and Document Classification Technologies",
+    "support": 0.01059
+   },
+   {
+    "itemset": "Advanced Neural Network Applications | Domain Adaptation and Few-Shot Learning",
+    "support": 0.01047
+   },
+   {
+    "itemset": "Coding theory and cryptography | Cryptography and Data Security",
+    "support": 0.01041
+   },
+   {
+    "itemset": "Computer Science and Engineering | Cryptographic Implementations and Security",
+    "support": 0.01035
+   }
+  ],
+  "2020": [
+   {
+    "itemset": "Quantum Computing Algorithms and Architecture | Quantum Information and Cryptography",
+    "support": 0.04
+   },
+   {
+    "itemset": "Natural Language Processing Techniques | Topic Modeling",
+    "support": 0.02613
+   },
+   {
+    "itemset": "Sentiment Analysis and Opinion Mining | Topic Modeling",
+    "support": 0.01742
+   },
+   {
+    "itemset": "Cloud Data Security Solutions | Cryptography and Data Security",
+    "support": 0.01574
+   },
+   {
+    "itemset": "Hate Speech and Cyberbullying Detection | Sentiment Analysis and Opinion Mining",
+    "support": 0.01424
+   },
+   {
+    "itemset": "Advanced Neural Network Applications | Domain Adaptation and Few-Shot Learning",
+    "support": 0.01333
+   },
+   {
+    "itemset": "Advanced Clustering Algorithms Research | Data Mining and Machine Learning Applications",
+    "support": 0.01309
+   },
+   {
+    "itemset": "Educational Technology and E-Learning | Multimedia Learning Systems",
+    "support": 0.01291
+   },
+   {
+    "itemset": "Speech Recognition and Synthesis | Speech and Audio Processing",
+    "support": 0.01273
+   },
+   {
+    "itemset": "Blockchain Technology Applications and Security | Blockchain Technology in Education and Learning",
+    "support": 0.01237
+   },
+   {
+    "itemset": "Sentiment Analysis and Opinion Mining | Text and Document Classification Technologies",
+    "support": 0.01237
+   },
+   {
+    "itemset": "Coding theory and cryptography | Cryptography and Residue Arithmetic",
+    "support": 0.01183
+   },
+   {
+    "itemset": "Coding theory and cryptography | Cryptographic Implementations and Security",
+    "support": 0.01021
+   },
+   {
+    "itemset": "Text and Document Classification Technologies | Topic Modeling",
+    "support": 0.01003
+   },
+   {
+    "itemset": "Cryptographic Implementations and Security | Cryptography and Residue Arithmetic",
+    "support": 0.00967
+   },
+   {
+    "itemset": "Information Systems Education and Curriculum Development | Technology and Education Systems",
+    "support": 0.00895
+   },
+   {
+    "itemset": "Advanced Authentication Protocols Security | Cryptography and Data Security",
+    "support": 0.00877
+   },
+   {
+    "itemset": "Evolutionary Algorithms and Applications | Metaheuristic Optimization Algorithms Research",
+    "support": 0.00877
+   },
+   {
+    "itemset": "Blockchain Technology Applications and Security | Cryptography and Data Security",
+    "support": 0.00853
+   },
+   {
+    "itemset": "Engineering and Information Technology | Mobile and Web Applications",
+    "support": 0.00829
+   }
+  ],
+  "2021": [
+   {
+    "itemset": "Quantum Computing Algorithms and Architecture | Quantum Information and Cryptography",
+    "support": 0.02497
+   },
+   {
+    "itemset": "Educational Technology and E-Learning | Multimedia Learning Systems",
+    "support": 0.01846
+   },
+   {
+    "itemset": "Blockchain Technology Applications and Security | Blockchain Technology in Education and Learning",
+    "support": 0.01816
+   },
+   {
+    "itemset": "Advanced Neural Network Applications | Domain Adaptation and Few-Shot Learning",
+    "support": 0.01671
+   },
+   {
+    "itemset": "Natural Language Processing Techniques | Topic Modeling",
+    "support": 0.01653
+   },
+   {
+    "itemset": "Engineering and Information Technology | Mobile and Web Applications",
+    "support": 0.01273
+   },
+   {
+    "itemset": "Sentiment Analysis and Opinion Mining | Topic Modeling",
+    "support": 0.01255
+   },
+   {
+    "itemset": "Cloud Data Security Solutions | Cryptography and Data Security",
+    "support": 0.01188
+   },
+   {
+    "itemset": "Advanced Neural Network Applications | Video Surveillance and Tracking Methods",
+    "support": 0.01146
+   },
+   {
+    "itemset": "Engineering and Information Technology | Web Applications and Data Management",
+    "support": 0.01038
+   },
+   {
+    "itemset": "Hate Speech and Cyberbullying Detection | Sentiment Analysis and Opinion Mining",
+    "support": 0.01019
+   },
+   {
+    "itemset": "Library Science and Information | Web and Library Services",
+    "support": 0.00959
+   },
+   {
+    "itemset": "Advanced Clustering Algorithms Research | Data Mining and Machine Learning Applications",
+    "support": 0.00947
+   },
+   {
+    "itemset": "Network Packet Processing and Optimization | Network Security and Intrusion Detection",
+    "support": 0.00935
+   },
+   {
+    "itemset": "Information Systems Education and Curriculum Development | Technology and Education Systems",
+    "support": 0.00899
+   },
+   {
+    "itemset": "Speech Recognition and Synthesis | Speech and Audio Processing",
+    "support": 0.00863
+   },
+   {
+    "itemset": "Blockchain Technology Applications and Security | Cryptography and Data Security",
+    "support": 0.00832
+   },
+   {
+    "itemset": "Internet of Things and AI | IoT and Edge/Fog Computing",
+    "support": 0.00826
+   },
+   {
+    "itemset": "Sentiment Analysis and Opinion Mining | Text and Document Classification Technologies",
+    "support": 0.00796
+   },
+   {
+    "itemset": "Augmented Reality Applications | Virtual Reality Applications and Impacts",
+    "support": 0.00784
+   }
+  ]
+ }
+}
