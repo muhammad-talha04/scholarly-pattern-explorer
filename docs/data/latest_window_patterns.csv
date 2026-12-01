@@ -1,26 +1,26 @@
 itemset,k,support_count,n_tx,support
-Quantum Computing Algorithms and Architecture | Quantum Information and Cryptography,2,791,14396,0.05494581828285635
-AI in cancer detection | Radiomics and Machine Learning in Medical Imaging,2,663,14396,0.046054459572103364
-Natural Language Processing Techniques | Topic Modeling,2,570,14396,0.0395943317588219
-Photovoltaic System Optimization Techniques | Solar Radiation and Photovoltaics,2,364,14396,0.025284801333703807
-Energy Load and Power Forecasting | Solar Radiation and Photovoltaics,2,340,14396,0.02361767157543762
-Cryptography and Data Security | Privacy-Preserving Technologies in Data,2,331,14396,0.022992497916087803
-Quantum Information and Cryptography | Quantum Mechanics and Applications,2,297,14396,0.02063073075854404
-Advanced Multi-Objective Optimization Algorithms | Metaheuristic Optimization Algorithms Research,2,289,14396,0.02007502083912198
-AI in Service Interactions | Digital Marketing and Social Media,2,287,14396,0.019936093359266462
-Evolutionary Algorithms and Applications | Metaheuristic Optimization Algorithms Research,2,256,14396,0.017782717421505972
-Anomaly Detection Techniques and Applications | Network Security and Intrusion Detection,2,249,14396,0.01729647124201167
-Artificial Intelligence in Healthcare and Education | Machine Learning in Healthcare,2,246,14396,0.017088080022228398
-Energy Load and Power Forecasting | Photovoltaic System Optimization Techniques,2,243,14396,0.016879688802445125
-Energy Load and Power Forecasting | Photovoltaic System Optimization Techniques | Solar Radiation and Photovoltaics,3,243,14396,0.016879688802445125
-Quantum Computing Algorithms and Architecture | Quantum Mechanics and Applications,2,222,14396,0.015420950263962212
-Quantum Computing Algorithms and Architecture | Quantum Information and Cryptography | Quantum Mechanics and Applications,3,209,14396,0.014517921644901361
-Artificial Intelligence in Healthcare and Education | Explainable Artificial Intelligence (XAI),2,208,14396,0.014448457904973604
-Sentiment Analysis and Opinion Mining | Topic Modeling,2,207,14396,0.014378994165045846
-AI in Service Interactions | Social Robot Interaction and HRI,2,204,14396,0.014170602945262572
-AI in Service Interactions | Technology Adoption and User Behaviour,2,196,14396,0.013614893025840511
-Machine Learning in Healthcare | Topic Modeling,2,181,14396,0.012572936926924145
-AI in cancer detection | Artificial Intelligence in Healthcare and Education,2,177,14396,0.012295081967213115
-Advanced Neural Network Applications | Domain Adaptation and Few-Shot Learning,2,171,14396,0.011878299527646569
-Advanced Text Analysis Techniques | Sentiment Analysis and Opinion Mining,2,169,14396,0.011739372047791054
-Quantum Computing Algorithms and Architecture | Quantum and electron transport phenomena,2,168,14396,0.011669908307863295
+Natural Language Processing Techniques | Topic Modeling,2,1130,24888,0.04540340726454516
+AI in cancer detection | Radiomics and Machine Learning in Medical Imaging,2,969,24888,0.0389344262295082
+Quantum Computing Algorithms and Architecture | Quantum Information and Cryptography,2,805,24888,0.032344905175184825
+Sentiment Analysis and Opinion Mining | Topic Modeling,2,556,24888,0.02234008357441337
+Cryptography and Data Security | Privacy-Preserving Technologies in Data,2,467,24888,0.01876406300225008
+Advanced Neural Network Applications | Domain Adaptation and Few-Shot Learning,2,460,24888,0.018482802957248474
+Ethics and Social Impacts of AI | Explainable Artificial Intelligence (XAI),2,450,24888,0.01808100289296046
+Advanced Multi-Objective Optimization Algorithms | Metaheuristic Optimization Algorithms Research,2,385,24888,0.015469302475088396
+Photovoltaic System Optimization Techniques | Solar Radiation and Photovoltaics,2,364,24888,0.014625522340083574
+Energy Load and Power Forecasting | Solar Radiation and Photovoltaics,2,341,24888,0.01370138219222115
+Hate Speech and Cyberbullying Detection | Sentiment Analysis and Opinion Mining,2,335,24888,0.013460302153648344
+Artificial Intelligence in Healthcare and Education | Machine Learning in Healthcare,2,330,24888,0.01325940212150434
+Evolutionary Algorithms and Applications | Metaheuristic Optimization Algorithms Research,2,328,24888,0.013179042108646738
+"Digitalization, Law, and Regulation | Ethics and Social Impacts of AI",2,326,24888,0.013098682095789136
+Emotion and Mood Recognition | Sentiment Analysis and Opinion Mining,2,311,24888,0.01249598199935712
+Adversarial Robustness in Machine Learning | Privacy-Preserving Technologies in Data,2,307,24888,0.012335261973641915
+Artificial Intelligence Applications | Ethics and Social Impacts of AI,2,300,24888,0.012054001928640309
+Quantum Information and Cryptography | Quantum Mechanics and Applications,2,297,24888,0.011933461909353906
+AI in Service Interactions | Digital Marketing and Social Media,2,290,24888,0.011652201864352299
+Artificial Intelligence in Healthcare and Education | Explainable Artificial Intelligence (XAI),2,289,24888,0.011612021857923498
+Anomaly Detection Techniques and Applications | Network Security and Intrusion Detection,2,279,24888,0.011210221793635487
+Privacy-Preserving Technologies in Data | Stochastic Gradient Optimization Techniques,2,276,24888,0.011089681774349084
+Artificial Intelligence in Healthcare | Machine Learning in Healthcare,2,269,24888,0.010808421729347477
+Artificial Intelligence Applications | Impact of AI and Big Data on Business and Society,2,269,24888,0.010808421729347477
+Artificial Intelligence in Healthcare and Education | Ethics and Social Impacts of AI,2,269,24888,0.010808421729347477

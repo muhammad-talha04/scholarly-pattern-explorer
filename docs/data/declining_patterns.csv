@@ -1,26 +1,26 @@
 itemset,first_window,first_support,last_window,last_support,change
-Quantum Computing Algorithms and Architecture | Quantum Information and Cryptography,2023,0.0576,2024,0.0549,-0.0026
-Quantum Computing Algorithms and Architecture | Quantum and electron transport phenomena,2023,0.0134,2024,0.0117,-0.0017
-Quantum Information and Cryptography | Quantum and electron transport phenomena,2023,0.0131,2024,0.0117,-0.0014
-Domain Adaptation and Few-Shot Learning | Multimodal Machine Learning Applications,2023,0.0088,2024,0.0074,-0.0014
-Quantum Computing Algorithms and Architecture | Quantum Information and Cryptography | Quantum and electron transport phenomena,2023,0.0114,2024,0.0101,-0.0013
-Advanced Multi-Objective Optimization Algorithms | Evolutionary Algorithms and Applications | Metaheuristic Optimization Algorithms Research,2023,0.0101,2024,0.0088,-0.0013
-Advanced Multi-Objective Optimization Algorithms | Evolutionary Algorithms and Applications,2023,0.0104,2024,0.0092,-0.0013
-Evolutionary Algorithms and Applications | Metaheuristic Optimization Algorithms Research,2023,0.019,2024,0.0178,-0.0012
-Adversarial Robustness in Machine Learning | Anomaly Detection Techniques and Applications,2023,0.0077,2024,0.0065,-0.0011
-AI in cancer detection | Digital Imaging for Blood Diseases,2023,0.0089,2024,0.0079,-0.001
-Privacy-Preserving Technologies in Data | Stochastic Gradient Optimization Techniques,2023,0.0115,2024,0.0106,-0.0009
-Advanced Multi-Objective Optimization Algorithms | Metaheuristic Optimization Algorithms Research,2023,0.0209,2024,0.0201,-0.0008
-Text and Document Classification Technologies | Topic Modeling,2023,0.0058,2024,0.005,-0.0008
-Neural Networks and Reservoir Computing | Quantum Information and Cryptography,2023,0.0064,2024,0.0056,-0.0008
-Artificial Intelligence in Healthcare | Machine Learning in Healthcare,2023,0.0123,2024,0.0117,-0.0007
-Cryptography and Data Security | Privacy-Preserving Technologies in Data,2023,0.0237,2024,0.023,-0.0007
-Advanced Neural Network Applications | Domain Adaptation and Few-Shot Learning,2023,0.0124,2024,0.0119,-0.0006
-AI in cancer detection | COVID-19 diagnosis using AI,2023,0.0088,2024,0.0083,-0.0005
-Advanced Memory and Neural Computing | Neural Networks and Reservoir Computing,2023,0.0088,2024,0.0083,-0.0005
-Quantum Information and Cryptography | Quantum optics and atomic interactions,2023,0.0096,2024,0.009,-0.0005
-Advanced Clustering Algorithms Research | Face and Expression Recognition,2023,0.0086,2024,0.0082,-0.0004
-"Privacy, Security, and Data Protection | Privacy-Preserving Technologies in Data",2023,0.007,2024,0.0066,-0.0004
-Neural Networks and Reservoir Computing | Optical Network Technologies,2023,0.009,2024,0.0086,-0.0004
-Adversarial Robustness in Machine Learning | Privacy-Preserving Technologies in Data,2023,0.0095,2024,0.009,-0.0004
-Solar Radiation and Photovoltaics | Solar Thermal and Photovoltaic Systems,2023,0.0075,2024,0.0072,-0.0003
+Quantum Computing Algorithms and Architecture | Quantum Information and Cryptography,2023,0.0369,2024,0.0323,-0.0046
+Quantum Computing Algorithms and Architecture | Quantum and electron transport phenomena,2023,0.0085,2024,0.0068,-0.0017
+Quantum Information and Cryptography | Quantum and electron transport phenomena,2023,0.0083,2024,0.0068,-0.0015
+Quantum Computing Algorithms and Architecture | Quantum Information and Cryptography | Quantum and electron transport phenomena,2023,0.0072,2024,0.0058,-0.0014
+Evolutionary Algorithms and Applications | Metaheuristic Optimization Algorithms Research,2023,0.0145,2024,0.0132,-0.0014
+Advanced Multi-Objective Optimization Algorithms | Metaheuristic Optimization Algorithms Research,2023,0.0166,2024,0.0155,-0.0012
+Advanced Multi-Objective Optimization Algorithms | Evolutionary Algorithms and Applications,2023,0.0075,2024,0.0064,-0.0011
+Cryptography and Data Security | Privacy-Preserving Technologies in Data,2023,0.0199,2024,0.0188,-0.0011
+Quantum Information and Cryptography | Quantum Mechanics and Applications,2023,0.013,2024,0.0119,-0.0011
+Advanced Multi-Objective Optimization Algorithms | Evolutionary Algorithms and Applications | Metaheuristic Optimization Algorithms Research,2023,0.0073,2024,0.0062,-0.0011
+AI in Service Interactions | Digital Marketing and Social Media,2023,0.0128,2024,0.0117,-0.0011
+Domain Adaptation and Few-Shot Learning | Multimodal Machine Learning Applications,2023,0.0072,2024,0.0063,-0.0009
+AI in cancer detection | Digital Imaging for Blood Diseases,2023,0.0075,2024,0.0065,-0.0009
+Adversarial Robustness in Machine Learning | Anomaly Detection Techniques and Applications,2023,0.006,2024,0.005,-0.0009
+Photovoltaic System Optimization Techniques | Solar Radiation and Photovoltaics,2023,0.0154,2024,0.0146,-0.0008
+Quantum Information and Cryptography | Quantum optics and atomic interactions,2023,0.0061,2024,0.0052,-0.0008
+Neural Networks and Reservoir Computing | Optical Network Technologies,2023,0.0058,2024,0.005,-0.0008
+Artificial Intelligence in Healthcare | Machine Learning in Healthcare,2023,0.0116,2024,0.0108,-0.0007
+AI in cancer detection | COVID-19 diagnosis using AI,2023,0.0063,2024,0.0056,-0.0007
+Advanced Text Analysis Techniques | Sentiment Analysis and Opinion Mining,2023,0.0079,2024,0.0072,-0.0007
+Anomaly Detection Techniques and Applications | Network Security and Intrusion Detection,2023,0.0119,2024,0.0112,-0.0007
+Sentiment Analysis and Opinion Mining | Text and Document Classification Technologies,2023,0.0097,2024,0.0091,-0.0006
+Privacy-Preserving Technologies in Data | Stochastic Gradient Optimization Techniques,2023,0.0117,2024,0.0111,-0.0006
+Quantum Computing Algorithms and Architecture | Quantum many-body systems,2023,0.0065,2024,0.006,-0.0005
+Quantum Computing Algorithms and Architecture | Quantum Mechanics and Applications,2023,0.0094,2024,0.0089,-0.0005
